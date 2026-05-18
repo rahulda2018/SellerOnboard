@@ -1,0 +1,16 @@
+# Node
+node_modules/
+npm-debug.log*
+
+# Build outputs
+frontend/dist/
+agent/target/
+
+# IDE / tooling
+.claude/
+*.iml
+.idea/
+.vscode/
+
+# OS
+.DS_Store
